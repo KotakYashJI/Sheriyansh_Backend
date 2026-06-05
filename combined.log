@@ -1,0 +1,9 @@
+{"level":"info","message":"DB Connected"}
+{"level":"info","message":"DB Connected","service":"user-service"}
+{"level":"info","message":"DB Connected","service":"user-service"}
+{"level":"info","message":"DB Connected","service":"user-service"}
+{"level":"info","message":"DB Connected","service":"user-service"}
+{"level":"info","message":"server is running on port 5000","service":"user-service"}
+{"level":"info","message":"DB Connected","service":"user-service"}
+{"level":"info","message":"server is running on port 5000"}
+{"level":"info","message":"DB Connected"}
